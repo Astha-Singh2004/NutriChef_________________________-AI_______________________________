@@ -1,0 +1,776 @@
+[
+  {
+    "name": "Low-Carb Avocado Chicken Salad",
+    "calories": 249,
+    "protein": 29,
+    "carbs": 13,
+    "fat": 8,
+    "prep_time": 15,
+    "total_time": 15,
+    "ingredients": [
+      "plain greek yogurt",
+      "lime juice",
+      "pepper",
+      "chili powder",
+      "avocado",
+      "chicken breast",
+      "celery",
+      "diced red onion"
+    ],
+    "instructions": "In a blender or food processor, combine the yogurt, lime juice, pepper, and chili powder and pulse to combine. Add \u00bd of the avocado and blend until creamy. In a medium bowl, combine the chicken, yogur"
+  },
+  {
+    "name": "Cinnamon Roll Cheesecake",
+    "calories": 501,
+    "protein": 7,
+    "carbs": 42,
+    "fat": 34,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "cream cheese",
+      "sugar",
+      "sour cream",
+      "vanilla extract",
+      "egg",
+      "butter",
+      "light brown sugar",
+      "cinnamon"
+    ],
+    "instructions": "Preheat oven to 325\u00b0F/160\u00b0C. In a bowl, beat the cream cheese and sugar until smooth. Add the sour cream and vanilla, and beat until there are no lumps."
+  },
+  {
+    "name": "Tomato And Anchovy Pasta",
+    "calories": 677,
+    "protein": 24,
+    "carbs": 109,
+    "fat": 13,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "unsalted butter",
+      "anchovies",
+      "panko breadcrumbs",
+      "freshly grated parmigiano-reggiano cheese",
+      "extra virgin olive oil",
+      "garlic",
+      "red pepper flakes",
+      "cherry tomato"
+    ],
+    "instructions": "Melt the butter in a large skillet over medium heat. Add 4 of the chopped anchovy filets and cook for 1 minute, until they begin to melt. Add the panko bread crumbs and cook for 3 minutes, stirring fr"
+  },
+  {
+    "name": "Blueberry Cream Muffins",
+    "calories": 273,
+    "protein": 3,
+    "carbs": 33,
+    "fat": 13,
+    "prep_time": 15,
+    "total_time": 35,
+    "ingredients": [
+      "egg",
+      "granulated sugar",
+      "vegetable oil",
+      "vanilla extract",
+      "flour",
+      "baking soda",
+      "baking powder",
+      "sour cream"
+    ],
+    "instructions": "In a mixing bowl, beat eggs. Gradually add sugar. While beating slowly pour in oil. Add vanilla. Combine the dry ingredients. Add dry ingredients alternately with sour cream to the egg mixture."
+  },
+  {
+    "name": "Nut-Free Macarons",
+    "calories": 82,
+    "protein": 1,
+    "carbs": 16,
+    "fat": 1,
+    "prep_time": 60,
+    "total_time": 80,
+    "ingredients": [
+      "large egg white",
+      "granulated sugar",
+      "all purpose flour",
+      "powdered sugar",
+      "vanilla extract",
+      "gel food coloring",
+      "buttercream frosting"
+    ],
+    "instructions": "In a bowl, beat egg whites until frothy. Gradually add the granulated sugar until stiff peaks form. In a separate bowl, whisk the flour and powdered sugar together. Then, sift the flour and powdered s"
+  },
+  {
+    "name": "Savory Lasagna",
+    "calories": 394,
+    "protein": 24,
+    "carbs": 22,
+    "fat": 21,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "whole milk ricotta cheese",
+      "shredded low-moisture mozzarella",
+      "grated parmesan cheese",
+      "large egg",
+      "fresh parsley",
+      "kosher salt",
+      "olive oil",
+      "medium yellow onion"
+    ],
+    "instructions": "Preheat the oven to 375\u02daF (190\u02daC). In a large bowl, mix together the ricotta, 2 cups (200 G) of mozzarella, 1 cup (110 G) of Parmesan, eggs, parsley and 1 teaspoon salt. Set aside. In a large pan, hea"
+  },
+  {
+    "name": "Browned \u201cButter\u201d Chocolate Chip Cookies",
+    "calories": 443,
+    "protein": 2,
+    "carbs": 49,
+    "fat": 27,
+    "prep_time": 10,
+    "total_time": 65,
+    "ingredients": [
+      "chopped pecans",
+      "refined coconut oil",
+      "dark brown sugar",
+      "granulated sugar",
+      "unsweetened non-dairy milk",
+      "vanilla extract",
+      "all-purpose flour",
+      "baking soda"
+    ],
+    "instructions": "Add the pecans to a large, high-walled skillet. Toast over medium heat for 5\u20138 minutes, until fragrant and beginning to darken slightly, stirring continuously to prevent burning. Pour in the melted co"
+  },
+  {
+    "name": "2-ingredient Pasta",
+    "calories": 808,
+    "protein": 55,
+    "carbs": 8,
+    "fat": 62,
+    "prep_time": 15,
+    "total_time": 260,
+    "ingredients": [
+      "shredded mozzarella cheese",
+      "egg yolk"
+    ],
+    "instructions": "Add the mozzarella to a bowl and microwave for 1-2 minutes, until melted. Allow the mozzarella to cool for 30 seconds. With a spatula, gently fold the egg yolk into the cheese."
+  },
+  {
+    "name": "100-Layer Lasagna",
+    "calories": 742,
+    "protein": 52,
+    "carbs": 45,
+    "fat": 32,
+    "prep_time": 180,
+    "total_time": 450,
+    "ingredients": [
+      "butter",
+      "flour",
+      "milk",
+      "salt",
+      "black pepper",
+      "nutmeg",
+      "olive oil",
+      "onion"
+    ],
+    "instructions": "Lay down about 6 feet (1.8 meters) of tinfoil on a flat surface. Place place 4 clusters of 2 lasagna noodles towards the left half of the foil sheet, leaving about a \u00bd-inch (1 cm) gap in between each "
+  },
+  {
+    "name": "Creamy Cajun Pasta",
+    "calories": 392,
+    "protein": 17,
+    "carbs": 30,
+    "fat": 24,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "unsalted butter",
+      "spicy italian sausage",
+      "kosher salt",
+      "medium yellow onion",
+      "jalape\u00f1o",
+      "minced garlic",
+      "tomato paste",
+      "McCormick\u00ae Jazzy Spice Blend"
+    ],
+    "instructions": "In a large, heavy-bottomed pot, melt the butter over medium heat until just bubbling. Add the sausage, then season with salt. Brown for 2 minutes on one side, then stir and brown on the other side for"
+  },
+  {
+    "name": "Vegan Butternut Squash Al Pastor Tacos",
+    "calories": 132,
+    "protein": 2,
+    "carbs": 25,
+    "fat": 3,
+    "prep_time": 20,
+    "total_time": 65,
+    "ingredients": [
+      "butternut squash",
+      "achiote",
+      "ancho chile powder",
+      "garlic powder",
+      "onion powder",
+      "ground coriander",
+      "dried thyme",
+      "ground cumin"
+    ],
+    "instructions": "Preheat the oven to 350\u00b0F (180\u00b0C). Line 2 baking sheets with parchment paper. In a large bowl, toss the butternut squash with the achiote powder, ancho chile powder, garlic powder, onion powder, coria"
+  },
+  {
+    "name": "Jacket Potato: The Pizazz",
+    "calories": 105,
+    "protein": 0,
+    "carbs": 24,
+    "fat": 0,
+    "prep_time": 20,
+    "total_time": 50,
+    "ingredients": [
+      "sweet potatoes",
+      "cooking spray",
+      "kosher salt",
+      "maple syrup or cinnamon butter",
+      "maple bacon bits",
+      "marshmallow fluff",
+      "rainbow sprinkles"
+    ],
+    "instructions": "Preheat oven to 375\u00b0F (190\u00b0C). Line a baking sheet with parchment paper. Thoroughly clean and dry potatoes. Slice in half lengthwise. Spray potatoes liberally with cooking spray season with salt. Plac"
+  },
+  {
+    "name": "Savoury Spaghetti With Meatballs",
+    "calories": 695,
+    "protein": 41,
+    "carbs": 51,
+    "fat": 33,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "olive oil",
+      "garlic",
+      "red pepper flakes",
+      "McCormick\u00ae Savory Spice Blend",
+      "tomato paste",
+      "canned whole peeled tomato",
+      "kosher salt",
+      "white bread"
+    ],
+    "instructions": "Make the sauce: In a large pot over medium-low heat, combine the olive oil and garlic and cook until the garlic begins to sizzle very gently. Add the red pepper flakes and cook, stirring, until the ga"
+  },
+  {
+    "name": "How To Make A Fresh Seacuterie Board",
+    "calories": 518,
+    "protein": 58,
+    "carbs": 40,
+    "fat": 11,
+    "prep_time": 75,
+    "total_time": 905,
+    "ingredients": [
+      "orange zest",
+      "fresh orange juice",
+      "ginger juice",
+      "garlic",
+      "low sodium soy sauce",
+      "toasted sesame oil",
+      "unsweetened mirin",
+      "apple cider vinegar"
+    ],
+    "instructions": "The day before serving, make the octopus salad: In a large bowl, whisk together the orange zest, orange juice, ginger juice, garlic, soy sauce, sesame oil, mirin, apple cider vinegar, jalape\u00f1o, sugar,"
+  },
+  {
+    "name": "Organic Quinoa Rice Cakes With Mediterranean Chicken",
+    "calories": 568,
+    "protein": 48,
+    "carbs": 49,
+    "fat": 18,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "garlic",
+      "salt",
+      "pepper",
+      "olive oil",
+      "lemon",
+      "boneless, skinless chicken cutlets",
+      "seeds of change organic quinoa and brown rice with garlic",
+      "zucchini"
+    ],
+    "instructions": "Mix together the garlic, salt, pepper, olive oil, and lemon juice to form a marinade. Toss the chicken in the mixture and let marinate for 15\u201320 minutes. Cut open the packages of Seeds of Change Organ"
+  },
+  {
+    "name": "Jacket Potato: The Old Fashioned",
+    "calories": 136,
+    "protein": 3,
+    "carbs": 28,
+    "fat": 1,
+    "prep_time": 20,
+    "total_time": 50,
+    "ingredients": [
+      "russet potato",
+      "cooking spray",
+      "kosher salt",
+      "milk or stock",
+      "cooked bacon",
+      "queso",
+      "green onion"
+    ],
+    "instructions": "Preheat oven to 375\u00b0F (190\u00b0C). Line a baking sheet with parchment paper. Thoroughly clean and dry potatoes. Slice in half lengthwise. Spray potatoes liberally with cooking spray season with salt. Plac"
+  },
+  {
+    "name": "Jazzy Shrimp And Grits",
+    "calories": 634,
+    "protein": 52,
+    "carbs": 11,
+    "fat": 40,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "McCormick\u00ae Jazzy Spice Blend",
+      "kosher salt",
+      "freshly ground black pepper",
+      "raw shrimp",
+      "water",
+      "stone ground corn grits",
+      "shredded white cheddar",
+      "unsalted butter"
+    ],
+    "instructions": "Make the shrimp: In a medium bowl, mix together the Jazzy Spice Blend, salt, and pepper. Add the shrimp and toss to coat thoroughly. Cover with plastic wrap and marinate in the refrigerator for 1 hour"
+  },
+  {
+    "name": "Jazzy Fried Chicken",
+    "calories": 460,
+    "protein": 44,
+    "carbs": 47,
+    "fat": 8,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "McCormick\u00ae Jazzy Spice Blend",
+      "kosher salt",
+      "freshly ground black pepper",
+      "buttermilk",
+      "bone-in, skin-on chicken thighs and drunmsticks",
+      "kosher salt",
+      "freshly ground black pepper",
+      "McCormick\u00ae Jazzy Spice Blend"
+    ],
+    "instructions": "Make the marinade: In a large bowl, add the Jazzy spice blend, salt, pepper, and buttermilk and whisk to combine. Add the chicken to the marinade and toss until fully coated. Cover with plastic wrap a"
+  },
+  {
+    "name": "Instant Energy Ginger Citrus Spritz",
+    "calories": 265,
+    "protein": 0,
+    "carbs": 32,
+    "fat": 0,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "sugar",
+      "cold water",
+      "fresh ginger",
+      "orange juice",
+      "prosecco",
+      "orange liqueur",
+      "club soda",
+      "navel orange"
+    ],
+    "instructions": "Make the ginger simple syrup: In a small saucepan over medium heat, combine the sugar, water, and ginger. Bring to a low boil, then reduce the heat to low and simmer for 5 minutes, until the sugar is "
+  },
+  {
+    "name": "50 Garlic Clove Potatoes Au Gratin",
+    "calories": 699,
+    "protein": 24,
+    "carbs": 51,
+    "fat": 46,
+    "prep_time": 15,
+    "total_time": 130,
+    "ingredients": [
+      "garlic",
+      "olive oil",
+      "kosher salt",
+      "half-and-half",
+      "heavy cream",
+      "cream cheese",
+      "shredded gruy\u00e8re cheese",
+      "shredded white cheddar cheese"
+    ],
+    "instructions": "Preheat the oven to 400\u00b0F (200\u00b0C). Grease an 8x8-inch square baking dish with nonstick cooking spray. Use a sharp knife to cut off the tops of the garlic heads and place them cut-side up on a large pi"
+  },
+  {
+    "name": "Hummus Caesar Salad",
+    "calories": 126,
+    "protein": 5,
+    "carbs": 10,
+    "fat": 8,
+    "prep_time": 5,
+    "total_time": 10,
+    "ingredients": [
+      "classic hummus",
+      "whole grain mustard",
+      "minced garlic",
+      "nutritional yeast",
+      "capers",
+      "lemon juice",
+      "white miso paste",
+      "extra virgin olive oil"
+    ],
+    "instructions": "Make the hummus Caesar dressing: In a medium bowl, combine 4 tablespoons of hummus, the mustard, garlic, nutritional yeast, capers, lemon juice, miso, and olive oil. Whisk until fully combined. Add an"
+  },
+  {
+    "name": "Milkshake: The Tiffany",
+    "calories": 850,
+    "protein": 19,
+    "carbs": 73,
+    "fat": 54,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "whole milk",
+      "dairy-free vanilla ice cream",
+      "chocolate candy",
+      "sprinkles",
+      "caramel sauce"
+    ],
+    "instructions": "In a blender, combine the milk, ice cream, and candy pieces. Blend on medium speed until fully combined, about 2 minutes. Pour the shake into a pint glass and top with the sprinkles. Finish with a dri"
+  },
+  {
+    "name": "Jacket Potato: The PSI (Peanut Sprinkle Ice Cream)",
+    "calories": 105,
+    "protein": 0,
+    "carbs": 24,
+    "fat": 0,
+    "prep_time": 20,
+    "total_time": 50,
+    "ingredients": [
+      "sweet potatoes",
+      "cooking spray",
+      "kosher salt",
+      "maple syrup or cinnamon butter",
+      "pumpkin brittle",
+      "ice cream",
+      "rainbow sprinkles"
+    ],
+    "instructions": "Preheat oven to 375\u00b0F (190\u00b0C). Line a baking sheet with parchment paper. Thoroughly clean and dry potatoes. Slice in half lengthwise. Spray potatoes liberally with cooking spray season with salt. Plac"
+  },
+  {
+    "name": "Sweet Potato Lentil Curry",
+    "calories": 298,
+    "protein": 13,
+    "carbs": 52,
+    "fat": 5,
+    "prep_time": 10,
+    "total_time": 33,
+    "ingredients": [
+      "cooking oil",
+      "onion",
+      "sweet potato",
+      "apple",
+      "carrot",
+      "garlic",
+      "lentils",
+      "tomato"
+    ],
+    "instructions": "Put the cooking oil in a pan. Once heated, add the onion, sweet potato, apple, carrot, and garlic. When onions are clear, add lentils and cook for another 3 minutes. Add the can of diced tomatoes, veg"
+  },
+  {
+    "name": "Zesty One-Pot Chicken Bake",
+    "calories": 785,
+    "protein": 45,
+    "carbs": 110,
+    "fat": 22,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "McCormick\u00ae Zesty Spice Blend",
+      "kosher salt",
+      "freshly ground black pepper",
+      "boneless, skinless chicken thighs",
+      "vegetable oil",
+      "unsalted butter",
+      "medium yellow onion",
+      "medium red bell pepper"
+    ],
+    "instructions": "Preheat the oven to 375\u02daF (190\u02daC). In a small bowl, combine 1 tablespoon of the Zesty spice blend, 1 teaspoon salt, and the pepper. Coat each piece of chicken evenly with seasoning blend. Set aside. I"
+  },
+  {
+    "name": "Hearty Lamb Chops With Couscous",
+    "calories": 1093,
+    "protein": 78,
+    "carbs": 76,
+    "fat": 53,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "kosher salt",
+      "McCormick\u00ae Hearty Spice Blend",
+      "freshly ground black pepper",
+      "lamb chop",
+      "canola oil",
+      "kosher salt",
+      "freshly ground black pepper",
+      "McCormick\u00ae Hearty Spice Blend"
+    ],
+    "instructions": "Make the dry rub: In a small bowl, mix together the salt, Hearty spice blend, and pepper. On a large plate, sprinkle the lamb chops evenly on both sides with the dry rub. Let sit for 5 minutes. Make t"
+  },
+  {
+    "name": "Jacket Potato: The Spud & Mighty",
+    "calories": 136,
+    "protein": 3,
+    "carbs": 28,
+    "fat": 1,
+    "prep_time": 20,
+    "total_time": 50,
+    "ingredients": [
+      "russet potato",
+      "cooking spray",
+      "kosher salt",
+      "milk or stock",
+      "cooked bacon",
+      "queso",
+      "potato chips"
+    ],
+    "instructions": "Preheat oven to 375\u00b0F (190\u00b0C). Line a baking sheet with parchment paper. Thoroughly clean and dry potatoes. Slice in half lengthwise. Spray potatoes liberally with cooking spray season with salt. Plac"
+  },
+  {
+    "name": "Relaxation Chamomile Lavender Hot Toddy",
+    "calories": 187,
+    "protein": 0,
+    "carbs": 16,
+    "fat": 0,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "water",
+      "chamomile",
+      "culinary lavender",
+      "honey",
+      "whiskey",
+      "lemon wedge"
+    ],
+    "instructions": "Combine the water, tea bag, and lavender buds in a small saucepan over medium-high heat. Bring to a boil, then reduce the heat to medium-low and simmer for 3-4 minutes, until the liquid is slightly re"
+  },
+  {
+    "name": "Milkshake: The Caramel Alon",
+    "calories": 878,
+    "protein": 19,
+    "carbs": 82,
+    "fat": 54,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "whole milk",
+      "dairy-free vanilla ice cream",
+      "chocolate candy",
+      "mini marshmallows",
+      "caramel sauce"
+    ],
+    "instructions": "In a blender, combine the milk, ice cream, and candy pieces. Blend on medium speed until fully combined, about 2 minutes. Pour the shake into a pint glass and top with the marshmallows. Finish with a "
+  },
+  {
+    "name": "Breyers\u00ae Ice Cream Tea Party",
+    "calories": null,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "prep_time": 180,
+    "total_time": 180,
+    "ingredients": [
+      "Breyers\u00ae Chocolate Ice Cream",
+      "pound cake",
+      "milk chocolate",
+      "natural sprinkles",
+      "cake ice cream cones",
+      "white royal icing",
+      "shortbread cookie",
+      "white chocolate covered pretzel rings"
+    ],
+    "instructions": "Make the chocolate finger sandwiches: Remove the Breyers\u00ae Chocolate Ice Cream from the freezer and let soften at room temperature for 5 minutes. Line a loaf pan with plastic wrap. Scoop the chocolate "
+  },
+  {
+    "name": "Delicious Pie Bar: Cloud Candy Pie",
+    "calories": 328,
+    "protein": 2,
+    "carbs": 22,
+    "fat": 28,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "graham cracker",
+      "unsalted butter",
+      "instant vanilla pudding mix",
+      "heavy cream",
+      "chocolate candy pieces",
+      "whipped cream"
+    ],
+    "instructions": "Line a baking sheet with parchment paper. In a medium bowl, mix together the graham cracker crumbs and butter until fully incorporated. Pour the crumbs into the prepared baking sheet and press firmly "
+  },
+  {
+    "name": "Hot Chocolate: The Undercover Lover",
+    "calories": 330,
+    "protein": 9,
+    "carbs": 41,
+    "fat": 16,
+    "prep_time": 5,
+    "total_time": 20,
+    "ingredients": [
+      "milk of choice",
+      "semi-sweet chocolate chips",
+      "ground cinnamon",
+      "mini marshmallows",
+      "chocolate drizzle"
+    ],
+    "instructions": "Over low heat, add milk and chocolate chips to a small saucepan. Stir until milk and chocolate chips are combined (approximately 10-15 minutes). Pour the hot chocolate mixture into a mug."
+  },
+  {
+    "name": "Breakfast Waffle: The Expert Brunch-er",
+    "calories": 1106,
+    "protein": 26,
+    "carbs": 162,
+    "fat": 40,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "nonstick cooking spray",
+      "waffle mix",
+      "milk",
+      "large egg",
+      "vegetable oil",
+      "all-purpose flour",
+      "granulated sugar",
+      "baking powder"
+    ],
+    "instructions": "Preheat a waffle iron to medium-high heat. Grease with nonstick spray. OPTION 1: If using prepared mix, in a medium bowl, whisk together the waffle mix, milk, egg, and vegetable oil until fully incorp"
+  },
+  {
+    "name": "Tofu Buddha Bowl",
+    "calories": 989,
+    "protein": 39,
+    "carbs": 140,
+    "fat": 32,
+    "prep_time": 10,
+    "total_time": 50,
+    "ingredients": [
+      "sesame oil",
+      "sweet mirin",
+      "McCormick\u00ae Fiery Spice Blend",
+      "kosher salt",
+      "extra firm tofu",
+      "medium sweet potato",
+      "medium broccoli crown",
+      "cooked quinoa"
+    ],
+    "instructions": "Preheat the oven to 400\u02daF (200\u02daC). Make the tofu marinade: In a medium bowl, mix together the sesame oil, mirin, Fiery spice blend, and salt. Cut the tofu lengthwise into \u00bd-inch (1 \u00bc cm) wide slabs, t"
+  },
+  {
+    "name": "The Best Pumpkin Pancakes",
+    "calories": 237,
+    "protein": 5,
+    "carbs": 35,
+    "fat": 7,
+    "prep_time": 15,
+    "total_time": 35,
+    "ingredients": [
+      "flour",
+      "sugar",
+      "baking powder",
+      "baking soda",
+      "salt",
+      "milk",
+      "butter",
+      "vanilla"
+    ],
+    "instructions": "Combine together the flour, sugar (or sweetener), baking powder, baking soda, and salt in a large-sized bowl. Make a well in the centre and whisk in the milk, slightly cooled melted butter, vanilla an"
+  },
+  {
+    "name": "Roasted Tomato Soup And Grilled Cheese",
+    "calories": 304,
+    "protein": 16,
+    "carbs": 13,
+    "fat": 20,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "roma tomatoes",
+      "olive oil",
+      "small white onion",
+      "garlic",
+      "McCormick\u00ae Savory Spice Blend",
+      "kosher salt",
+      "fresh ground black pepper",
+      "vegetable stock"
+    ],
+    "instructions": "Make the Roasted Tomato Soup: Preheat the oven to 300\u00b0F (150\u00b0C). Line a baking sheet with parchment paper. In a large bowl, toss together the tomatoes, olive oil, onion, garlic, Savory spice blend, sa"
+  },
+  {
+    "name": "Jacket Potato: The Idealist",
+    "calories": 136,
+    "protein": 3,
+    "carbs": 28,
+    "fat": 1,
+    "prep_time": 20,
+    "total_time": 50,
+    "ingredients": [
+      "russet potato",
+      "cooking spray",
+      "kosher salt",
+      "milk or stock",
+      "roasted chickpeas",
+      "queso",
+      "green onion"
+    ],
+    "instructions": "Preheat oven to 375\u00b0F (190\u00b0C). Line a baking sheet with parchment paper. Thoroughly clean and dry potatoes. Slice in half lengthwise. Spray potatoes liberally with cooking spray season with salt. Plac"
+  },
+  {
+    "name": "Savoury White Fish With Simmered Tomatoes",
+    "calories": 246,
+    "protein": 38,
+    "carbs": 5,
+    "fat": 4,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "olive oil",
+      "garlic",
+      "McCormick\u00ae Savory Spice Blend",
+      "canned whole tomatoes",
+      "dry white wine",
+      "bay leaf",
+      "kosher salt",
+      "freshly ground black pepper"
+    ],
+    "instructions": "Heat the olive oil in a large skillet over medium-low heat. Add the garlic and 1 teaspoon of Savory spice blend and cook until fragrant, stirring often and ensuring the garlic does not brown, about 3 "
+  },
+  {
+    "name": "Jacket Potato: The Canadian",
+    "calories": 105,
+    "protein": 0,
+    "carbs": 24,
+    "fat": 0,
+    "prep_time": 20,
+    "total_time": 50,
+    "ingredients": [
+      "sweet potatoes",
+      "cooking spray",
+      "kosher salt",
+      "maple syrup or cinnamon butter",
+      "maple bacon bits",
+      "ice cream",
+      "mini chocolate chips"
+    ],
+    "instructions": "Preheat oven to 375\u00b0F (190\u00b0C). Line a baking sheet with parchment paper. Thoroughly clean and dry potatoes. Slice in half lengthwise. Spray potatoes liberally with cooking spray season with salt. Plac"
+  },
+  {
+    "name": "Fiery Chicken Wings",
+    "calories": 777,
+    "protein": 35,
+    "carbs": 21,
+    "fat": 63,
+    "prep_time": 0,
+    "total_time": 0,
+    "ingredients": [
+      "chicken wings",
+      "kosher salt",
+      "freshly ground black pepper",
+      "canola oil",
+      "unsalted butter",
+      "fresh lime juice",
+      "garlic",
+      "brown sugar"
+    ],
+    "instructions": "Preheat the oven to 350\u00baF (180\u02daC). Line a baking sheet with parchment paper. Season the wings all over with salt and pepper and set on the prepared baking sheet. Bake the wings until the internal temp"
+  }
+]
